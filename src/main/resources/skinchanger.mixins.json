@@ -6,6 +6,7 @@
   "mixins": [
   ],
   "client": [
+    "OptionsScreenMixin"
   ],
   "injectors": {
     "defaultRequire": 1
