@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "skinchanger",
+  "version": "${version}",
+  "name": "SkinChanger",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/skinchanger/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.jxstmaurice.skinchanger.client.MainClient"
+    ],
+    "main": [
+      "dev.jxstmaurice.skinchanger.Main"
+    ]
+  },
+  "mixins": [
+    "skinchanger.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
